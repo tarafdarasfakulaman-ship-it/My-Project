@@ -1,0 +1,290 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. G. Viswanathan",
+    "role": "Founder & Chancellor, VIT",
+    "affiliation": "",
+    "image": "./index_files/Dr.G.Viswanathan-Chancellor.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "2",
+    "name": "Mr. Sankar Viswanathan",
+    "role": "Vice President, VIT",
+    "affiliation": "",
+    "image": "./index_files/Mr.-Sankar-Viswanathan.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "3",
+    "name": "Ms. Kadhambari S. Viswanathan",
+    "role": "Assistant Vice President, VIT",
+    "affiliation": "",
+    "image": "./index_files/kadambari.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "4",
+    "name": "Mrs. Ramani Balasundaram",
+    "role": "Trustee, VIT",
+    "affiliation": "",
+    "image": "./index_files/trustee.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "5",
+    "name": "Prof. G S Tomar",
+    "role": "Chair, IEEE MP Section",
+    "affiliation": "",
+    "image": "./index_files/Geetam_Tomar.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "6",
+    "name": "Prof (Dr.) Satish Kumar Modh",
+    "role": "Vice-Chancellor, VIT Bhopal University",
+    "affiliation": "",
+    "image": "./index_files/Satish-Kumar-Modh-Vice-Chancelor.png",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "7",
+    "name": "Dr. T. B. Sridharan",
+    "role": "Pro-Vice-Chancellor, VIT Bhopal University",
+    "affiliation": "",
+    "image": "./index_files/sridharam.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "8",
+    "name": "Mr. K K Nair",
+    "role": "Registrar, VIT Bhopal University",
+    "affiliation": "",
+    "image": "./index_files/kknair.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "9",
+    "name": "Dr. Ankur Beohar",
+    "role": "Branch Counselor, IEEE Student Branch-VIT Bhopal University",
+    "affiliation": "",
+    "image": "./index_files/ankur.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "10",
+    "name": "Dr. M Suresh",
+    "role": "Deen SEEE, VIT Bhopal University",
+    "affiliation": "",
+    "image": "./index_files/suresh.jpg",
+    "category": "Conference Leadership"
+  },
+  {
+    "id": "11",
+    "name": "Dr. V Sivasankaran",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "12",
+    "name": "Dr. Deep Chandra Upadhyay",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "13",
+    "name": "Dr. Anirban Bhowmick",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "14",
+    "name": "Dr. Jitendra Aggarwal",
+    "role": "Rajiv Gandhi Prodyogiki Vishwavidyalaya, Bhopal",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "15",
+    "name": "Dr. V Sivasankaran",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "16",
+    "name": "Dr. Deep Chandra Upadhyay",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "17",
+    "name": "Dr. Anirban Bhowmick",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "18",
+    "name": "Dr. Jitendra Aggarwal",
+    "role": "Rajiv Gandhi Prodyogiki Vishwavidyalaya, Bhopal",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "19",
+    "name": "Dr. V Sivasankaran",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "20",
+    "name": "Dr. Deep Chandra Upadhyay",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "21",
+    "name": "Dr. Anirban Bhowmick",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "22",
+    "name": "Dr. Jitendra Aggarwal",
+    "role": "Rajiv Gandhi Prodyogiki Vishwavidyalaya, Bhopal",
+    "affiliation": "",
+    "image": "",
+    "category": "General Co-Chairs"
+  },
+  {
+    "id": "23",
+    "name": "Dr. Pallabi Sarkar",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "24",
+    "name": "Dr. Soumitra K Nayak",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "25",
+    "name": "Dr. Vijayalaxmi Biradar",
+    "role": "IQAC Head, Kalinga University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "26",
+    "name": "Dr. N. ANVESH KUMAR",
+    "role": "Assistant Professor, VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "27",
+    "name": "Dr. Pallabi Sarkar",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "28",
+    "name": "Dr. Soumitra K Nayak",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "29",
+    "name": "Dr. Vijayalaxmi Biradar",
+    "role": "IQAC Head, Kalinga University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "30",
+    "name": "Dr. N. ANVESH KUMAR",
+    "role": "Assistant Professor, VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "31",
+    "name": "Dr. Pallabi Sarkar",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "32",
+    "name": "Dr. Soumitra K Nayak",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "33",
+    "name": "Dr. Vijayalaxmi Biradar",
+    "role": "IQAC Head, Kalinga University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "34",
+    "name": "Dr. N. ANVESH KUMAR",
+    "role": "Assistant Professor, VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Technical Program Committee Chairs"
+  },
+  {
+    "id": "35",
+    "name": "Dr. Arindam Dutta",
+    "role": "VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Publication Chair"
+  },
+  {
+    "id": "36",
+    "name": "Dr. Anurag Tiwari",
+    "role": "Assistant Professor, VIT Bhopal University",
+    "affiliation": "",
+    "image": "",
+    "category": "Publication Chair"
+  }
+]

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | IECS 2026</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark" style="background: var(--bg-color);">
+
+  <!-- Check Admin Auth Status immediately -->
+  <script>
+    fetch('/api/admin/check')
+      .then(res => res.json())
+      .then(data => {
+        if (!data.loggedIn) {
+          window.location.href = 'login.html';
+        }
+      })
+      .catch(() => {
+        window.location.href = 'login.html';
+      });
+  </script>
+
+  <!-- --- HEADER --- -->
+  <header style="position: relative; border-bottom: 1px solid var(--surface-border);">
+    <div class="container nav-container" style="height: 5rem;">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="12" r="2" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">IECS <span>Admin Portal</span></span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">
+          <i class="fa-solid fa-arrow-left" style="margin-right: 6px;"></i>Public Site
+        </a>
+        <button id="logout-btn" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem; background: #ef4444; box-shadow: none;">
+          <i class="fa-solid fa-right-from-bracket" style="margin-right: 6px;"></i>Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- MAIN WORKSPACE --- -->
+  <main class="container admin-layout">
+    <div class="admin-header-row">
+      <div>
+        <h1 style="font-size: 2rem;">Conference Console</h1>
+        <p style="color: var(--text-secondary);">Manage all dynamic content and configuration for the IECS website.</p>
+      </div>
+    </div>
+
+    <!-- Section switching tabs -->
+    <div class="admin-nav">
+      <button class="tab-btn active" data-target="general-section">General Settings</button>
+      <button class="tab-btn" data-target="dates-section">Important Dates</button>
+      <button class="tab-btn" data-target="tracks-section">Tracks & CFP</button>
+      <button class="tab-btn" data-target="speakers-section">Keynotes</button>
+      <button class="tab-btn" data-target="committee-section">Committee</button>
+      <button class="tab-btn" data-target="registration-section">Registration</button>
+      <button class="tab-btn" data-target="security-section">Security</button>
+    </div>
+
+    <!-- --- GENERAL SETTINGS SECTION --- -->
+    <div id="general-section" class="glass-panel admin-section active" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <h2 style="margin-bottom: 1.5rem;"><i class="fa-solid fa-gear" style="margin-right: 8px; color: var(--primary-color);"></i>General Settings</h2>
+      <form id="general-form">
+        <div class="form-group">
+          <label for="conf-title">Conference Full Name</label>
+          <input type="text" id="conf-title" class="form-control" required>
+        </div>
+        <div class="about-grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group">
+            <label for="conf-acronym">Conference Acronym</label>
+            <input type="text" id="conf-acronym" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="conf-dates">Conference Dates</label>
+            <input type="text" id="conf-dates" class="form-control" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="conf-venue">Venue / Location</label>
+          <input type="text" id="conf-venue" class="form-control" required>
+        </div>
+        <div class="about-grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group">
+            <label for="conf-countdown">Countdown Start Date (YYYY-MM-DDTHH:MM:SS)</label>
+            <input type="text" id="conf-countdown" class="form-control" placeholder="e.g. 2026-07-17T09:00:00" required>
+          </div>
+          <div class="form-group">
+            <label for="conf-submission">Paper Submission Portal URL</label>
+            <input type="url" id="conf-submission" class="form-control" required>
+          </div>
+        </div>
+        <div class="about-grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group">
+            <label for="conf-email">Contact Email</label>
+            <input type="email" id="conf-email" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="conf-phone">Contact Phone</label>
+            <input type="text" id="conf-phone" class="form-control" required>
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom: 2rem;">
+          <label for="conf-about">About Conference Paragraph</label>
+          <textarea id="conf-about" class="form-control" rows="5" required style="resize: vertical;"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk" style="margin-right: 8px;"></i>Save Settings</button>
+      </form>
+    </div>
+
+    <!-- --- IMPORTANT DATES SECTION --- -->
+    <div id="dates-section" class="glass-panel admin-section" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2><i class="fa-solid fa-calendar-days" style="margin-right: 8px; color: var(--primary-color);"></i>Important Dates</h2>
+        <button class="btn btn-primary" onclick="openAddModal('date')"><i class="fa-solid fa-plus" style="margin-right: 6px;"></i>Add New Date</button>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Event Description</th>
+              <th>Deadline Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-dates-table">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- --- TRACKS SECTION --- -->
+    <div id="tracks-section" class="glass-panel admin-section" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2><i class="fa-solid fa-microchip" style="margin-right: 8px; color: var(--primary-color);"></i>Tracks & Topics</h2>
+        <button class="btn btn-primary" onclick="openAddModal('track')"><i class="fa-solid fa-plus" style="margin-right: 6px;"></i>Add New Track</button>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 30%;">Track Title</th>
+              <th style="width: 55%;">Topics Covered</th>
+              <th style="width: 15%;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-tracks-table">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- --- SPEAKERS SECTION --- -->
+    <div id="speakers-section" class="glass-panel admin-section" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2><i class="fa-solid fa-users" style="margin-right: 8px; color: var(--primary-color);"></i>Keynote Speakers</h2>
+        <button class="btn btn-primary" onclick="openAddModal('speaker')"><i class="fa-solid fa-plus" style="margin-right: 6px;"></i>Add Speaker</button>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 10%;">Photo</th>
+              <th style="width: 25%;">Name</th>
+              <th style="width: 25%;">Affiliation</th>
+              <th style="width: 30%;">Bio Description</th>
+              <th style="width: 10%;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-speakers-table">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- --- COMMITTEE SECTION --- -->
+    <div id="committee-section" class="glass-panel admin-section" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2><i class="fa-solid fa-id-card" style="margin-right: 8px; color: var(--primary-color);"></i>Committee Members</h2>
+        <button class="btn btn-primary" onclick="openAddModal('committee')"><i class="fa-solid fa-plus" style="margin-right: 6px;"></i>Add Member</button>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Member Name</th>
+              <th>Role</th>
+              <th>Affiliation</th>
+              <th>Category</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-committee-table">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- --- REGISTRATION SECTION --- -->
+    <div id="registration-section" class="glass-panel admin-section" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h2><i class="fa-solid fa-wallet" style="margin-right: 8px; color: var(--primary-color);"></i>Registration Fees</h2>
+        <button class="btn btn-primary" onclick="openAddModal('registration')"><i class="fa-solid fa-plus" style="margin-right: 6px;"></i>Add Category</button>
+      </div>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Category Title</th>
+              <th>National Fee</th>
+              <th>International Fee</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-registration-table">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- --- SECURITY SECTION --- -->
+    <div id="security-section" class="glass-panel admin-section" style="padding: 2.5rem; margin-bottom: 3rem;">
+      <h2 style="margin-bottom: 1.5rem;"><i class="fa-solid fa-lock" style="margin-right: 8px; color: var(--primary-color);"></i>Change Admin Password</h2>
+      <form id="password-form" style="max-width: 480px;">
+        <div class="form-group">
+          <label for="current-password">Current Password</label>
+          <input type="password" id="current-password" class="form-control" required autocomplete="current-password">
+        </div>
+        <div class="form-group">
+          <label for="new-password">New Password</label>
+          <input type="password" id="new-password" class="form-control" required autocomplete="new-password">
+        </div>
+        <div class="form-group" style="margin-bottom: 2rem;">
+          <label for="confirm-password">Confirm New Password</label>
+          <input type="password" id="confirm-password" class="form-control" required autocomplete="new-password">
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-key" style="margin-right: 8px;"></i>Change Password</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- --- EDITING MODAL OVERLAYS --- -->
+  
+  <!-- Important Dates Modal -->
+  <div id="date-modal" class="modal">
+    <div class="glass-panel modal-content">
+      <div class="modal-header">
+        <h3 id="date-modal-title">Add/Edit Date Entry</h3>
+        <button class="modal-close" onclick="closeModal('date')">&times;</button>
+      </div>
+      <form id="date-form">
+        <input type="hidden" id="date-id">
+        <div class="form-group">
+          <label for="date-event">Event Description</label>
+          <input type="text" id="date-event" class="form-control" placeholder="e.g. Full Paper Submission Deadline" required>
+        </div>
+        <div class="form-group">
+          <label for="date-value">Deadline Date</label>
+          <input type="text" id="date-value" class="form-control" placeholder="e.g. March 15, 2026" required>
+        </div>
+        <div class="form-group" style="flex-direction: row; gap: 0.5rem; align-items: center; margin-bottom: 1.5rem;">
+          <input type="checkbox" id="date-passed" style="width: 1.2rem; height: 1.2rem; cursor: pointer;">
+          <label for="date-passed" style="cursor: pointer;">Mark as Deadline Passed (greys out on timeline)</label>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Save Entry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Tracks Modal -->
+  <div id="track-modal" class="modal">
+    <div class="glass-panel modal-content">
+      <div class="modal-header">
+        <h3 id="track-modal-title">Add/Edit Track</h3>
+        <button class="modal-close" onclick="closeModal('track')">&times;</button>
+      </div>
+      <form id="track-form">
+        <input type="hidden" id="track-id">
+        <div class="form-group">
+          <label for="track-title">Track Title</label>
+          <input type="text" id="track-title" class="form-control" placeholder="e.g. Track 1: Intelligent Electronics" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+          <label for="track-topics">Topics (Comma separated list)</label>
+          <textarea id="track-topics" class="form-control" rows="5" placeholder="Topic 1, Topic 2, Topic 3" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Save Track</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Committee Modal -->
+  <div id="committee-modal" class="modal">
+    <div class="glass-panel modal-content">
+      <div class="modal-header">
+        <h3 id="committee-modal-title">Add/Edit Committee Member</h3>
+        <button class="modal-close" onclick="closeModal('committee')">&times;</button>
+      </div>
+      <form id="committee-form">
+        <input type="hidden" id="committee-id">
+        <div class="form-group">
+          <label for="committee-name">Member Name</label>
+          <input type="text" id="committee-name" class="form-control" placeholder="e.g. Dr. Rajesh Baghel" required>
+        </div>
+        <div class="form-group">
+          <label for="committee-role">Role</label>
+          <input type="text" id="committee-role" class="form-control" placeholder="e.g. Organizing Chair" required>
+        </div>
+        <div class="form-group">
+          <label for="committee-affiliation">Affiliation</label>
+          <input type="text" id="committee-affiliation" class="form-control" placeholder="e.g. VIT Bhopal University" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+          <label for="committee-category">Category Tab</label>
+          <select id="committee-category" class="form-control" style="background: #0f172a;" required>
+            <option value="Advisory Committee">Advisory Committee</option>
+            <option value="Organizing Committee">Organizing Committee</option>
+            <option value="Technical Program Committee">Technical Program Committee</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Save Member</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Speakers Modal -->
+  <div id="speaker-modal" class="modal">
+    <div class="glass-panel modal-content">
+      <div class="modal-header">
+        <h3 id="speaker-modal-title">Add/Edit Keynote Speaker</h3>
+        <button class="modal-close" onclick="closeModal('speaker')">&times;</button>
+      </div>
+      <form id="speaker-form" enctype="multipart/form-data">
+        <input type="hidden" id="speaker-id">
+        <div class="form-group">
+          <label for="speaker-name">Speaker Name</label>
+          <input type="text" id="speaker-name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="speaker-affiliation">Affiliation / Designation</label>
+          <input type="text" id="speaker-affiliation" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="speaker-bio">Brief Bio</label>
+          <textarea id="speaker-bio" class="form-control" rows="4" style="resize: vertical;" required></textarea>
+        </div>
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+          <label for="speaker-image">Profile Image File (Optional)</label>
+          <input type="file" id="speaker-image" class="form-control" accept="image/*" style="padding: 0.5rem;">
+          <small style="color: var(--text-secondary); margin-top: 0.25rem;">Select an image file to upload as the speaker's headshot.</small>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Save Speaker</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Registration Fees Modal -->
+  <div id="registration-modal" class="modal">
+    <div class="glass-panel modal-content">
+      <div class="modal-header">
+        <h3 id="registration-modal-title">Add/Edit Registration Category</h3>
+        <button class="modal-close" onclick="closeModal('registration')">&times;</button>
+      </div>
+      <form id="registration-form">
+        <input type="hidden" id="registration-id">
+        <div class="form-group">
+          <label for="registration-category">Category Title</label>
+          <input type="text" id="registration-category" class="form-control" placeholder="e.g. Student (IEEE Member)" required>
+        </div>
+        <div class="form-group">
+          <label for="registration-national">National Fee (INR)</label>
+          <input type="text" id="registration-national" class="form-control" placeholder="e.g. INR 4,500" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+          <label for="registration-international">International Fee (USD)</label>
+          <input type="text" id="registration-international" class="form-control" placeholder="e.g. USD 150" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Save Category</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Message Alert System -->
+  <div id="alert-toast" class="alert-toast" style="display: none;">
+    <i class="fa-solid fa-circle-check" id="alert-toast-icon"></i>
+    <span id="alert-toast-text">Success message</span>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "iecs-2026-website",
+  "version": "1.0.0",
+  "description": "IEEE International Conference on Intelligent Electronics & Computational System (IECS 2026)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^1.4.5-lts.1"
+  },
+  "author": "Antigravity AI",
+  "license": "ISC"
+}

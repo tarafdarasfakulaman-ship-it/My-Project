@@ -1,0 +1,311 @@
+{
+  "admin": {
+    "username": "admin",
+    "passwordHash": "$2b$12$oo9qCj1HsPuF9QQMx4rfNe1EmfXMxurRM9tlykgxM1QE9iC3aTPuS"
+  },
+  "general": {
+    "title": "IEEE International Conference on Intelligent Electronics & Computational System",
+    "acronym": "IECS 2026",
+    "dates": "July 17 - 18, 2026",
+    "venue": "VIT Bhopal University, Bhopal, Madhya Pradesh, India",
+    "countdownDate": "2026-07-17T09:00:00",
+    "contactEmail": "iecs2026@vitbhopal.ac.in",
+    "contactPhone": "+91-755-6778900",
+    "submissionUrl": "https://cmt3.research.microsoft.com/IECS2026",
+    "aboutText": "The First IEEE International Conference on Intelligent Electronics & Computational System (IECS 2026) is a premier platform organized by VIT Bhopal University. The conference aims to bring together leading researchers, academicians, scientists, and industry professionals from around the globe to share their novel research findings, ideas, and experiences in the fields of electronics engineering, computational intelligence, and smart systems. IECS 2026 will feature keynote speeches by renowned experts, technical paper presentations, and interactive discussions, providing an excellent opportunity for collaboration and academic growth."
+  },
+  "importantDates": [
+    {
+      "id": "1",
+      "event": "Full Paper Submission Deadline",
+      "date": "March 15, 2026",
+      "passed": false
+    },
+    {
+      "id": "2",
+      "event": "Acceptance Notification",
+      "date": "May 10, 2026",
+      "passed": false
+    },
+    {
+      "id": "3",
+      "event": "Camera-Ready Submission",
+      "date": "June 10, 2026",
+      "passed": false
+    },
+    {
+      "id": "4",
+      "event": "Author Registration Deadline",
+      "date": "June 25, 2026",
+      "passed": false
+    },
+    {
+      "id": "5",
+      "event": "Conference Dates",
+      "date": "July 17 - 18, 2026",
+      "passed": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "1",
+      "title": "Track 1: Intelligent Electronics & Devices",
+      "topics": [
+        "Microelectronics & Semiconductor Devices",
+        "VLSI Design & Embedded Systems",
+        "Sensors, Actuators & Smart Systems",
+        "Internet of Things (IoT) hardware and protocols",
+        "Analog and Mixed-Signal Circuits"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Track 2: Computational Intelligence & Systems",
+      "topics": [
+        "Machine Learning & Deep Learning Architectures",
+        "Computer Vision & Pattern Recognition",
+        "Natural Language Processing & Speech Recognition",
+        "Robotics, Automation & Intelligent Control",
+        "Big Data Analytics & Data Science"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Track 3: Power, Energy & Industrial Systems",
+      "topics": [
+        "Power Electronics & Motor Drives",
+        "Smart Grid Systems & Integration",
+        "Renewable Energy & Sustainability",
+        "Electric Vehicle (EV) Technologies",
+        "Industrial Automation & Control Systems"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Track 4: Communication & Cyber-Physical Systems",
+      "topics": [
+        "5G/6G Wireless Networks",
+        "Ad-hoc & Sensor Networks",
+        "Cyber Security & Privacy",
+        "Cloud & Edge Computing",
+        "Signal Processing for Communications"
+      ]
+    }
+  ],
+  "committee": [
+    {
+      "id": "1",
+      "name": "Dr. G. Viswanathan",
+      "role": "Founder & Chancellor, VIT",
+      "affiliation": "",
+      "image": "./index_files/Dr.G.Viswanathan-Chancellor.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "2",
+      "name": "Mr. Sankar Viswanathan",
+      "role": "Vice President, VIT",
+      "affiliation": "",
+      "image": "./index_files/Mr.-Sankar-Viswanathan.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "3",
+      "name": "Ms. Kadhambari S. Viswanathan",
+      "role": "Assistant Vice President, VIT",
+      "affiliation": "",
+      "image": "./index_files/kadambari.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "4",
+      "name": "Mrs. Ramani Balasundaram",
+      "role": "Trustee, VIT",
+      "affiliation": "",
+      "image": "./index_files/trustee.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "5",
+      "name": "Prof. G S Tomar",
+      "role": "Chair, IEEE MP Section",
+      "affiliation": "",
+      "image": "./index_files/Geetam_Tomar.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "6",
+      "name": "Prof (Dr.) Satish Kumar Modh",
+      "role": "Vice-Chancellor, VIT Bhopal University",
+      "affiliation": "",
+      "image": "./index_files/Satish-Kumar-Modh-Vice-Chancelor.png",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "7",
+      "name": "Dr. T. B. Sridharan",
+      "role": "Pro-Vice-Chancellor, VIT Bhopal University",
+      "affiliation": "",
+      "image": "./index_files/sridharam.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "8",
+      "name": "Mr. K K Nair",
+      "role": "Registrar, VIT Bhopal University",
+      "affiliation": "",
+      "image": "./index_files/kknair.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "9",
+      "name": "Dr. Ankur Beohar",
+      "role": "Branch Counselor, IEEE Student Branch-VIT Bhopal University",
+      "affiliation": "",
+      "image": "./index_files/ankur.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "10",
+      "name": "Dr. M Suresh",
+      "role": "Deen SEEE, VIT Bhopal University",
+      "affiliation": "",
+      "image": "./index_files/suresh.jpg",
+      "category": "Conference Leadership"
+    },
+    {
+      "id": "11",
+      "name": "Dr. V Sivasankaran",
+      "role": "VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "General Co-Chairs"
+    },
+    {
+      "id": "12",
+      "name": "Dr. Deep Chandra Upadhyay",
+      "role": "VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "General Co-Chairs"
+    },
+    {
+      "id": "13",
+      "name": "Dr. Anirban Bhowmick",
+      "role": "VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "General Co-Chairs"
+    },
+    {
+      "id": "14",
+      "name": "Dr. Jitendra Aggarwal",
+      "role": "Rajiv Gandhi Prodyogiki Vishwavidyalaya, Bhopal",
+      "affiliation": "",
+      "image": "",
+      "category": "General Co-Chairs"
+    },
+    {
+      "id": "15",
+      "name": "Dr. Pallabi Sarkar",
+      "role": "VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "Technical Program Committee Chairs"
+    },
+    {
+      "id": "16",
+      "name": "Dr. Soumitra K Nayak",
+      "role": "VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "Technical Program Committee Chairs"
+    },
+    {
+      "id": "17",
+      "name": "Dr. Vijayalaxmi Biradar",
+      "role": "IQAC Head, Kalinga University",
+      "affiliation": "",
+      "image": "",
+      "category": "Technical Program Committee Chairs"
+    },
+    {
+      "id": "18",
+      "name": "Dr. N. ANVESH KUMAR",
+      "role": "Assistant Professor, VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "Technical Program Committee Chairs"
+    },
+    {
+      "id": "19",
+      "name": "Dr. Arindam Dutta",
+      "role": "VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "Publication Chair"
+    },
+    {
+      "id": "20",
+      "name": "Dr. Anurag Tiwari",
+      "role": "Assistant Professor, VIT Bhopal University",
+      "affiliation": "",
+      "image": "",
+      "category": "Publication Chair"
+    }
+  ],
+  "speakers": [
+    {
+      "id": "1",
+      "name": "Prof. Devendra Jalihal",
+      "affiliation": "Director, IIT Guwahati",
+      "bio": "Expert in signal processing and wireless networks with over 30 years of academic and research experience. Leading various national projects in telecom systems.",
+      "image": "/uploads/speaker1_placeholder.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Anshu Kundra",
+      "affiliation": "Principal AI Researcher, Microsoft India",
+      "bio": "Leading research in energy-efficient deep learning architectures and deterministic artificial intelligence models for edge-based IoT devices.",
+      "image": "/uploads/speaker2_placeholder.jpg"
+    }
+  ],
+  "registration": [
+    {
+      "id": "1",
+      "category": "Student (IEEE Member)",
+      "national": "INR 4,500",
+      "international": "USD 150"
+    },
+    {
+      "id": "2",
+      "category": "Student (Non-IEEE Member)",
+      "national": "INR 5,500",
+      "international": "USD 200"
+    },
+    {
+      "id": "3",
+      "category": "Faculty / Academician (IEEE Member)",
+      "national": "INR 6,500",
+      "international": "USD 250"
+    },
+    {
+      "id": "4",
+      "category": "Faculty / Academician (Non-IEEE)",
+      "national": "INR 8,000",
+      "international": "USD 320"
+    },
+    {
+      "id": "5",
+      "category": "Industry Professional",
+      "national": "INR 9,500",
+      "international": "USD 400"
+    },
+    {
+      "id": "6",
+      "category": "Attendee (Non-Presenting)",
+      "national": "INR 2,500",
+      "international": "USD 100"
+    }
+  ]
+}
